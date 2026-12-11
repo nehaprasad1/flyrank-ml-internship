@@ -1,0 +1,26 @@
+{
+  "slice": "month=2026-03, pages with >=100 GSC impressions in d1-15; inputs d1-15; label d16-31",
+  "label": "declining_with_demand = daily impressions d16-31 < 0.8 x daily impressions d1-15",
+  "rule": "score = max(0, -momentum_d1_15) x (2 if CTR below same-position median else 1); ties by imp_d1_15",
+  "seed": 42,
+  "pages": 77540,
+  "clients": 38,
+  "all_pages": {
+    "base_rate": 0.3275728656177457,
+    "precision@100": 0.98,
+    "precision@500": 0.912,
+    "precision@top10%": 0.6894506061387671
+  },
+  "ml04_heldout_clients": {
+    "clients": 10,
+    "pages": 15793,
+    "base_rate": 0.18090293167859178,
+    "precision@100": 0.98,
+    "precision@top10%": 0.5604813172894236
+  },
+  "refresh_actions_only": {
+    "pages": 39434,
+    "precision@100": 0.83,
+    "precision@500": 0.826
+  }
+}
