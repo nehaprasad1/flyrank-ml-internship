@@ -1,0 +1,251 @@
+{
+  "decision_moment": "2026-06-15",
+  "ranking": "frozen ML-07 rule (pre-registered, confirmed on sealed June test)",
+  "pages_scored": 79564,
+  "sites": 45,
+  "actions": {
+    "refresh_content": 24139,
+    "refresh_content_and_snippet": 23908,
+    "monitor": 16960,
+    "rewrite_title_meta": 14140,
+    "check_indexing": 417
+  },
+  "action_by_confidence": {
+    "check_indexing": {
+      "high": 122,
+      "low": 0,
+      "medium": 295
+    },
+    "monitor": {
+      "high": 27,
+      "low": 7714,
+      "medium": 9219
+    },
+    "refresh_content": {
+      "high": 847,
+      "low": 6727,
+      "medium": 16565
+    },
+    "refresh_content_and_snippet": {
+      "high": 2451,
+      "low": 5596,
+      "medium": 15861
+    },
+    "rewrite_title_meta": {
+      "high": 72,
+      "low": 6937,
+      "medium": 7131
+    }
+  },
+  "confidence_check_may": [
+    {
+      "confidence": "high",
+      "pages": 3011.0,
+      "share_declined": 0.8644968449020259
+    },
+    {
+      "confidence": "medium",
+      "pages": 4643.0,
+      "share_declined": 0.7331466724100797
+    },
+    {
+      "confidence": "low",
+      "pages": 842.0,
+      "share_declined": 0.6377672209026128
+    },
+    {
+      "confidence": "all top 10%",
+      "pages": 8496.0,
+      "share_declined": 0.7702448210922788
+    },
+    {
+      "confidence": "May base rate",
+      "pages": 84966.0,
+      "share_declined": 0.39731186592283974
+    }
+  ],
+  "monitoring_history": [
+    {
+      "month": "2026-01",
+      "pages": 46425,
+      "base rate": 0.18390953150242326,
+      "rule p@top10%": 0.6195605342524774,
+      "rule lift": 3.3688331930980633,
+      "cliffs in top 10%": 0.20831538130116328,
+      "base-rate change": NaN,
+      "TRIGGER": ""
+    },
+    {
+      "month": "2026-02",
+      "pages": 59361,
+      "base rate": 0.22425498222738835,
+      "rule p@top10%": 0.5283018867924528,
+      "rule lift": 2.355808916908563,
+      "cliffs in top 10%": 0.025101078167115903,
+      "base-rate change": 0.04034545072496509,
+      "TRIGGER": ""
+    },
+    {
+      "month": "2026-03",
+      "pages": 77540,
+      "base rate": 0.3275728656177457,
+      "rule p@top10%": 0.6894506061387671,
+      "rule lift": 2.104724409448819,
+      "cliffs in top 10%": 0.06628836729429971,
+      "base-rate change": 0.10331788339035733,
+      "TRIGGER": ""
+    },
+    {
+      "month": "2026-04",
+      "pages": 85944,
+      "base rate": 0.5006399515963883,
+      "rule p@top10%": 0.7239934838259251,
+      "rule lift": 1.4461360534997865,
+      "cliffs in top 10%": 0.06155457295787759,
+      "base-rate change": 0.17306708597864262,
+      "TRIGGER": "base rate jump; "
+    },
+    {
+      "month": "2026-05",
+      "pages": 84966,
+      "base rate": 0.39731186592283974,
+      "rule p@top10%": 0.7702448210922788,
+      "rule lift": 1.9386403658074103,
+      "cliffs in top 10%": 0.15218926553672316,
+      "base-rate change": -0.10332808567354856,
+      "TRIGGER": ""
+    },
+    {
+      "month": "2026-06",
+      "pages": 79564,
+      "base rate": 0.519544014881102,
+      "rule p@top10%": 0.8300653594771242,
+      "rule lift": 1.5976805346647776,
+      "cliffs in top 10%": 0.0524132730015083,
+      "base-rate change": 0.12223214895826229,
+      "TRIGGER": ""
+    }
+  ],
+  "top10_refresh_rows_no_ids": [
+    {
+      "rank_overall": 310,
+      "rank_in_site": 58,
+      "action": "refresh_content_and_snippet",
+      "reason_code": "sliding_and_low_ctr",
+      "confidence": "high",
+      "imp_d1_7": 2131.0,
+      "imp_d9_15": 215.0,
+      "ctr_d1_15": 0.167,
+      "expected_ctr": 0.351,
+      "position_d1_15": 7.427
+    },
+    {
+      "rank_overall": 315,
+      "rank_in_site": 59,
+      "action": "refresh_content_and_snippet",
+      "reason_code": "sliding_and_low_ctr",
+      "confidence": "high",
+      "imp_d1_7": 1258.0,
+      "imp_d9_15": 130.0,
+      "ctr_d1_15": 0.339,
+      "expected_ctr": 0.351,
+      "position_d1_15": 6.358
+    },
+    {
+      "rank_overall": 317,
+      "rank_in_site": 60,
+      "action": "refresh_content_and_snippet",
+      "reason_code": "sliding_and_low_ctr",
+      "confidence": "medium",
+      "imp_d1_7": 200.0,
+      "imp_d9_15": 20.0,
+      "ctr_d1_15": 0.0,
+      "expected_ctr": 0.351,
+      "position_d1_15": 8.614
+    },
+    {
+      "rank_overall": 318,
+      "rank_in_site": 61,
+      "action": "refresh_content_and_snippet",
+      "reason_code": "sliding_and_low_ctr",
+      "confidence": "high",
+      "imp_d1_7": 1289.0,
+      "imp_d9_15": 134.0,
+      "ctr_d1_15": 0.207,
+      "expected_ctr": 0.351,
+      "position_d1_15": 7.738
+    },
+    {
+      "rank_overall": 320,
+      "rank_in_site": 52,
+      "action": "refresh_content_and_snippet",
+      "reason_code": "sliding_and_low_ctr",
+      "confidence": "medium",
+      "imp_d1_7": 190.0,
+      "imp_d9_15": 19.0,
+      "ctr_d1_15": 0.0,
+      "expected_ctr": 0.351,
+      "position_d1_15": 8.455
+    },
+    {
+      "rank_overall": 321,
+      "rank_in_site": 62,
+      "action": "refresh_content_and_snippet",
+      "reason_code": "sliding_and_low_ctr",
+      "confidence": "high",
+      "imp_d1_7": 4507.0,
+      "imp_d9_15": 472.0,
+      "ctr_d1_15": 0.0,
+      "expected_ctr": 0.351,
+      "position_d1_15": 8.334
+    },
+    {
+      "rank_overall": 322,
+      "rank_in_site": 35,
+      "action": "refresh_content_and_snippet",
+      "reason_code": "sliding_and_low_ctr",
+      "confidence": "high",
+      "imp_d1_7": 474.0,
+      "imp_d9_15": 49.0,
+      "ctr_d1_15": 0.0,
+      "expected_ctr": 0.281,
+      "position_d1_15": 18.128
+    },
+    {
+      "rank_overall": 324,
+      "rank_in_site": 37,
+      "action": "refresh_content_and_snippet",
+      "reason_code": "sliding_and_low_ctr",
+      "confidence": "medium",
+      "imp_d1_7": 208.0,
+      "imp_d9_15": 21.0,
+      "ctr_d1_15": 0.0,
+      "expected_ctr": 0.281,
+      "position_d1_15": 15.148
+    },
+    {
+      "rank_overall": 325,
+      "rank_in_site": 1,
+      "action": "refresh_content_and_snippet",
+      "reason_code": "sliding_and_low_ctr",
+      "confidence": "high",
+      "imp_d1_7": 7521.0,
+      "imp_d9_15": 792.0,
+      "ctr_d1_15": 0.269,
+      "expected_ctr": 0.351,
+      "position_d1_15": 8.641
+    },
+    {
+      "rank_overall": 327,
+      "rank_in_site": 34,
+      "action": "refresh_content_and_snippet",
+      "reason_code": "sliding_and_low_ctr",
+      "confidence": "medium",
+      "imp_d1_7": 207.0,
+      "imp_d9_15": 21.0,
+      "ctr_d1_15": 0.0,
+      "expected_ctr": 0.351,
+      "position_d1_15": 5.496
+    }
+  ]
+}

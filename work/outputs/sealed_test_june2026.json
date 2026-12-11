@@ -1,0 +1,15 @@
+{
+  "design": "SEALED: train 2026-01..2026-05 -> test 2026-06",
+  "test pages": 79564,
+  "base rate": 0.519544014881102,
+  "model AUC": 0.6931620863783503,
+  "rule AUC": 0.712058925028966,
+  "model p@top10%": 0.7829311211664153,
+  "rule p@top10%": 0.8300653594771242,
+  "model lift": 1.506958214782995,
+  "rule lift": 1.5976805346647776,
+  "clients": 45,
+  "preregistered_ship": "rule",
+  "frame_builder": "work/scripts/refresh_lane.py::build_frame('2026-06')",
+  "seed": 42
+}

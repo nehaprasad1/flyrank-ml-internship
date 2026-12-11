@@ -1,0 +1,9 @@
+{
+  "decided_before_sealed_test": true,
+  "ship": "rule",
+  "criterion": "higher mean lift@top10% over time splits Mar/Apr/May (train on all earlier dev months)",
+  "time_split_mean_lift": {
+    "model": 1.6587792209511882,
+    "rule": 1.8298336095853385
+  }
+}

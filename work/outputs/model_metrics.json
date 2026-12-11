@@ -1,0 +1,47 @@
+{
+  "split": "March 2026, client-grouped GroupShuffleSplit(test_size=0.25, seed=42) - same as ML-07",
+  "base_rate": 0.18090293167859178,
+  "k_top10": 1579,
+  "sklearn": "1.9.0",
+  "seed": 42,
+  "features": [
+    "log_imp_d1_15",
+    "ctr_d1_15",
+    "position_d1_15",
+    "days_active_d1_15",
+    "momentum_d1_15",
+    "ctr_gap",
+    "peak_day_share_d1_15",
+    "trend_vs_prev_half",
+    "client_momentum_d1_15",
+    "content_age_days",
+    "content_type",
+    "main_intent"
+  ],
+  "results": {
+    "dummy (random order)": {
+      "ROC-AUC": 0.4996915700763393,
+      "precision@100": 0.08,
+      "precision@top10%": 0.17479417352754908,
+      "lift@top10%": 0.9662318454744777
+    },
+    "ML-07 rule (frozen)": {
+      "ROC-AUC": 0.6778205793406554,
+      "precision@100": 0.98,
+      "precision@top10%": 0.5604813172894236,
+      "lift@top10%": 3.0982434175540314
+    },
+    "logistic regression (12 feat.)": {
+      "ROC-AUC": 0.7416548587169618,
+      "precision@100": 0.96,
+      "precision@top10%": 0.6079797340088664,
+      "lift@top10%": 3.3608064190416616
+    },
+    "gradient-boosted trees": {
+      "ROC-AUC": 0.7287787278974338,
+      "precision@100": 0.95,
+      "precision@top10%": 0.525649145028499,
+      "lift@top10%": 2.905697216463103
+    }
+  }
+}

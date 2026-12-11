@@ -1,0 +1,112 @@
+[
+  {
+    "design":"BEFORE: random page split (Mar)",
+    "test pages":19385,
+    "base rate":0.3275728656,
+    "model AUC":0.7362597489,
+    "rule AUC":0.6659083993,
+    "model p@top10%":0.7002063983,
+    "rule p@top10%":0.7012383901,
+    "model lift":2.1375592176,
+    "rule lift":2.1407096365
+  },
+  {
+    "design":"AFTER: client-grouped split (Mar, = ML-08)",
+    "test pages":15793,
+    "base rate":0.1809029317,
+    "model AUC":0.7416548587,
+    "rule AUC":0.6778205793,
+    "model p@top10%":0.607979734,
+    "rule p@top10%":0.5604813173,
+    "model lift":3.360806419,
+    "rule lift":3.0982434176
+  },
+  {
+    "design":"client-grouped 5-fold, fold 1 (Mar)",
+    "test pages":17610,
+    "base rate":0.349290176,
+    "model AUC":0.6984243543,
+    "rule AUC":0.6452254998,
+    "model p@top10%":0.6797274276,
+    "rule p@top10%":0.6473594549,
+    "model lift":1.9460250366,
+    "rule lift":1.8533571777
+  },
+  {
+    "design":"client-grouped 5-fold, fold 2 (Mar)",
+    "test pages":14981,
+    "base rate":0.4148588212,
+    "model AUC":0.7559037523,
+    "rule AUC":0.7431407165,
+    "model p@top10%":0.7663551402,
+    "rule p@top10%":0.8251001335,
+    "model lift":1.8472673138,
+    "rule lift":1.9888696863
+  },
+  {
+    "design":"client-grouped 5-fold, fold 3 (Mar)",
+    "test pages":14988,
+    "base rate":0.4123298639,
+    "model AUC":0.619045921,
+    "rule AUC":0.5859106645,
+    "model p@top10%":0.6028037383,
+    "rule p@top10%":0.6168224299,
+    "model lift":1.461945377,
+    "rule lift":1.4959441067
+  },
+  {
+    "design":"client-grouped 5-fold, fold 4 (Mar)",
+    "test pages":14981,
+    "base rate":0.2222815566,
+    "model AUC":0.7708456375,
+    "rule AUC":0.6713191563,
+    "model p@top10%":0.6301735648,
+    "rule p@top10%":0.5594125501,
+    "model lift":2.8350240761,
+    "rule lift":2.5166845083
+  },
+  {
+    "design":"client-grouped 5-fold, fold 5 (Mar)",
+    "test pages":14980,
+    "base rate":0.235246996,
+    "model AUC":0.7145363259,
+    "rule AUC":0.6356289687,
+    "model p@top10%":0.611481976,
+    "rule p@top10%":0.5867823765,
+    "model lift":2.5993189557,
+    "rule lift":2.4943246311
+  },
+  {
+    "design":"time: train 2026-01..2026-02 -> test 2026-03",
+    "test pages":77540,
+    "base rate":0.3275728656,
+    "model AUC":0.6538368905,
+    "rule AUC":0.6646783244,
+    "model p@top10%":0.6112973949,
+    "rule p@top10%":0.6894506061,
+    "model lift":1.8661417323,
+    "rule lift":2.1047244094
+  },
+  {
+    "design":"time: train 2026-01..2026-03 -> test 2026-04",
+    "test pages":85944,
+    "base rate":0.5006399516,
+    "model AUC":0.5808080435,
+    "rule AUC":0.5940461373,
+    "model p@top10%":0.6023970212,
+    "rule p@top10%":0.7239934838,
+    "model lift":1.2032539937,
+    "rule lift":1.4461360535
+  },
+  {
+    "design":"time: train 2026-01..2026-04 -> test 2026-05",
+    "test pages":84966,
+    "base rate":0.3973118659,
+    "model AUC":0.6780043628,
+    "rule AUC":0.6731573149,
+    "model p@top10%":0.7576506591,
+    "rule p@top10%":0.7702448211,
+    "model lift":1.9069419368,
+    "rule lift":1.9386403658
+  }
+]
