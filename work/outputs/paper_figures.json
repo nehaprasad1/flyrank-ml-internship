@@ -1,0 +1,60 @@
+{
+  "momentum_buckets": [
+    {
+      "bucket": "fell > 40%",
+      "n": 47406,
+      "share_declining": 0.6261865586634603
+    },
+    {
+      "bucket": "fell 10\u201340%",
+      "n": 92753,
+      "share_declining": 0.4090649359050381
+    },
+    {
+      "bucket": "flat (\u00b110%)",
+      "n": 75033,
+      "share_declining": 0.297509095997761
+    },
+    {
+      "bucket": "rose 10\u201365%",
+      "n": 90515,
+      "share_declining": 0.25290835773076287
+    },
+    {
+      "bucket": "rose > 65%",
+      "n": 48529,
+      "share_declining": 0.2306455933565497
+    }
+  ],
+  "dev_base_rate": 0.35014792398288147,
+  "signal_verdicts": [
+    {
+      "signal": "Early momentum: falling from week 1 to week 2",
+      "verdict": "CONFIRMED",
+      "evidence": "fell >40% vs rose >65%: higher decline share in 5 of 5 months"
+    },
+    {
+      "signal": "CTR below other pages at the same position (Fix-CTR flag)",
+      "verdict": "CONFIRMED",
+      "evidence": "positions 1-20, below vs at/above the position median: higher in 5 of 5 months"
+    },
+    {
+      "signal": "One-day spike (best day >= 50% of days 1-15)",
+      "verdict": "MIXED",
+      "evidence": "higher decline share than smooth pages in 4 of 5 months (reversed in the high-decline month)"
+    },
+    {
+      "signal": "Page age 365+ days vs under 90 days",
+      "verdict": "FALSE",
+      "evidence": "365+ days vs 90 days or younger: older pages declined more in 0 of 5 months (April about level)"
+    },
+    {
+      "signal": "Volume (quick-win flag): impressions, days 1-15",
+      "verdict": "FALSE",
+      "evidence": "March: flat at 32-34% from 100 to 10k impressions (97.6% of pages); ML-07"
+    }
+  ],
+  "ml08_site_wins": 1,
+  "ml08_sites": 10,
+  "june_scope_share": 0.38135317011445774
+}
